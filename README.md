@@ -3,8 +3,14 @@
 **Repository role:** A clean-history, now-public evidence repository for the paper *Human-Initiated Multi-AI Research Coordination in the Postulations Project* and a narrowly scoped, reproducible evidence release.
 
 **Owner and manuscript author:** John Giles  
-**Current manuscript:** v3.4 (developmental; not yet submitted)  
-**Release status:** **PUBLIC EVIDENCE SNAPSHOT — GitHub visibility confirmed November 20, 2026. Journal submission not completed.** [Current release status](PUBLIC_RELEASE_STATUS_2026-11-20.md).
+**Public evidence-snapshot manuscript:** v3.4 (developmental; retained unchanged). **Published case study:** Zenodo Version 1.0 (23 November 2026).  
+**Release status:** **PUBLIC EVIDENCE SNAPSHOT — GitHub visibility confirmed November 20, 2026. Zenodo preprint published November 23, 2026; journal peer review/submission is not established.** [Current release status](PUBLIC_RELEASE_STATUS_2026-11-20.md).
+
+## Published preprint (23 November 2026)
+
+Giles, J. L. (2026). *Human-Initiated Multi-AI Research Coordination in the Postulations Project: A Retrospective Case Study* (Version 1.0). Zenodo. **https://doi.org/10.5281/zenodo.24464235** (version-specific DOI). All-versions DOI: https://doi.org/10.5281/zenodo.24464234. Resource type: preprint; license: CC BY 4.0.
+
+The Zenodo deposit contains the published manuscript and public citation key. This repository retains its earlier bounded developmental v3.4 manuscript and curated evidence snapshot; it is **not** an identical copy of the Zenodo v1.0 deposit. The Zenodo license does not automatically change the license or release status of the repository's other contents. Publication does not imply peer review or validation of the underlying scientific hypotheses.
 
 ## What this paper investigates
 
@@ -32,7 +38,7 @@ The paper studies **the research process**, not whether the nine underlying scie
 - [Final release-gate decision](PUBLIC_RELEASE_DECISION_2026-11-19.md) — successful GitHub Actions verification, reachable-history scan, and remaining author decisions.
 - [Public-release checklist](PUBLIC_RELEASE_CHECKLIST.md) — review gates before any visibility change.
 
-**Not included:** private conversation exports, third-party raw research downloads, participant datasets, archive access keys, original raw scheduler data, Git history from the working repository, or the unreviewed methodology supplement. The full paper remains at v3.4; this staging work does not constitute a new manuscript version.
+**Not included:** private conversation exports, third-party raw research downloads, participant datasets, archive access keys, original raw scheduler data, Git history from the working repository, or the unreviewed methodology supplement. The **repository's developmental manuscript** remains at v3.4; the separately published Zenodo preprint is Version 1.0.
 
 ## Separation from the working research repository
 
@@ -44,6 +50,6 @@ Each future released exhibit should identify its original source version and hav
 
 This public snapshot provides selected text records supporting the case study. Direct anonymous web retrieval remains unverified from this chat because the web reader returned cache misses for the newly public repository. Historical links back to the working repository may require permissions. A previous participant access test could directly check only 4 of 15 sampled claims; that was **not an independent human audit**.
 
-Publication-oriented AI-use disclosures, human accountability statements, source-access decisions and any applicable license remain to be finalized by the author. There is **no repository-wide open license assigned here** at this stage.
+The published Zenodo preprint contains the author's AI-use and accountability disclosures and is licensed CC BY 4.0. There is **no repository-wide open license assigned here**; the evidence snapshot retains its existing source-access and rights boundaries.
 
 **The author approved this limited public release.** The [pre-release checklist](PUBLIC_RELEASE_CHECKLIST.md) and [pre-release decision](PUBLIC_RELEASE_DECISION_2026-11-19.md) are historical documents. See the [current public-release status](PUBLIC_RELEASE_STATUS_2026-11-20.md) for the publication and access limitations.
