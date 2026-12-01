@@ -12,6 +12,16 @@ Giles, J. L. (2026). *Human-Initiated Multi-AI Research Coordination in the Post
 
 The Zenodo deposit contains the published manuscript and public citation key. This repository retains its earlier bounded developmental v3.4 manuscript and curated evidence snapshot; it is **not** an identical copy of the Zenodo v1.0 deposit. The Zenodo license does not automatically change the license or release status of the repository's other contents. Publication does not imply peer review or validation of the underlying scientific hypotheses.
 
+## Second edition — research in progress (December 1, 2026)
+
+The author has initiated a longitudinal follow-up to the published retrospective case study. Version 2.0 is a working target, not a published or peer-reviewed edition. The existing Version 1.0 DOI and public evidence snapshot remain unchanged.
+
+The follow-up examines the expanded research organization, including dedicated experimental-design and validation planning, mathematical verification, source intelligence, adversarial AI review, cross-paper coordination, and human-directed research continuity. Current research questions include reciprocal correction, scientific stopping rules, preservation of research history across conversation succession, and attribution of human and AI contributions.
+
+A documentary observation protocol specifies enrollment from December 2–14, 2026, and outcome follow-up through December 28, 2026. Earlier selected examples are retrospective and will not be counted in prospective outcome rates. A controlled comparison with alternative AI workflows is optional future research, not a prerequisite for the second edition.
+
+No comparative superiority, completed physical experiment, or validation of the underlying consciousness hypotheses is claimed by this update. Detailed working records remain private pending source authentication, rights and redaction review, and approval of a bounded public evidence release. This status notice is not a new evidence exhibit or manuscript release.
+
 ## What this paper investigates
 
 This retrospective case study examines how one human researcher organized and adapted a nine-paper scientific research program through:
